@@ -1,0 +1,30 @@
+{
+  "name": "AB Cosmetics",
+  "logo": "logo.svg",
+  "whatsappNumber": "",
+  "phone": "+212 5 00 00 00 00",
+  "address": { "fr": "12 rue des Roses (adresse d’exemple)", "en": "12 Rose Street (sample address)", "ar": "12 زنقة الورود (عنوان للمثال)" },
+  "hours": { "fr": "Lundi à samedi, 10:00 à 20:00", "en": "Monday to Saturday, 10:00 to 20:00", "ar": "من الإثنين إلى السبت، من 10:00 إلى 20:00" },
+  "delivery": { "fee": 30, "freeFrom": 300 },
+  "defaultTheme": "auto",
+  "themes": {
+    "light": { "bg": "#fbe9e7", "ink": "#3a2a2c", "muted": "#6e555a", "card": "#ffffff", "soft": "#f3cfcb", "button": "#3a2a2c", "buttonInk": "#ffffff", "accent": "#99384d" },
+    "night": { "bg": "#1e1719", "ink": "#f8e9e7", "muted": "#c9b2b5", "card": "#2a2023", "soft": "#3a2b2e", "button": "#f3cfcb", "buttonInk": "#2a1d20", "accent": "#f09aa6" },
+    "plum": { "bg": "#2b1420", "ink": "#f8e3d6", "muted": "#d8b6ac", "card": "#3a1d2c", "soft": "#5a2a3c", "button": "#e8b4a0", "buttonInk": "#2b1420", "accent": "#e8b4a0" }
+  },
+  "categories": ["clean", "hydrate", "protect", "makeup"],
+  "routine": ["foam", "cream", "spf"],
+  "products": [
+    { "id": "foam", "category": "clean", "shape": "pump", "color": "#ffffff", "price": 75, "name": { "fr": "Mousse nettoyante", "en": "Cleansing foam", "ar": "رغوة منظفة" }, "info": { "fr": "Douce, 150 ml", "en": "Gentle, 150 ml", "ar": "لطيفة، 150 مل" } },
+    { "id": "water", "category": "clean", "shape": "bottle", "color": "#f4b8b8", "price": 69, "name": { "fr": "Eau micellaire", "en": "Micellar water", "ar": "ماء ميسيلار" }, "info": { "fr": "Démaquille, 200 ml", "en": "Removes make-up, 200 ml", "ar": "مزيل المكياج، 200 مل" } },
+    { "id": "cream", "category": "hydrate", "shape": "jar", "color": "#fbe3df", "price": 110, "name": { "fr": "Crème à la rose", "en": "Rose cream", "ar": "كريم بالورد" }, "info": { "fr": "Hydrate, 50 ml", "en": "Hydrates, 50 ml", "ar": "مرطب، 50 مل" } },
+    { "id": "serum", "category": "hydrate", "shape": "bottle", "color": "#e79a94", "price": 135, "name": { "fr": "Sérum hydratant", "en": "Hydrating serum", "ar": "سيروم مرطب" }, "info": { "fr": "Acide hyaluronique, 30 ml", "en": "Hyaluronic acid, 30 ml", "ar": "حمض الهيالورونيك، 30 مل" } },
+    { "id": "spf", "category": "protect", "shape": "tube", "color": "#f6d7a7", "price": 129, "name": { "fr": "Crème solaire SPF 50", "en": "Sunscreen SPF 50", "ar": "واقي الشمس SPF 50" }, "info": { "fr": "Sans traces blanches, 50 ml", "en": "No white cast, 50 ml", "ar": "دون آثار بيضاء، 50 مل" } },
+    { "id": "balm", "category": "protect", "shape": "tube", "color": "#e79a94", "price": 39, "name": { "fr": "Baume à lèvres", "en": "Lip balm", "ar": "مرطب الشفاه" }, "info": { "fr": "Argan, 10 ml", "en": "Argan, 10 ml", "ar": "بالأركان، 10 مل" } },
+    { "id": "lip", "category": "makeup", "shape": "lipstick", "color": "#c4475c", "price": 89, "name": { "fr": "Rouge à lèvres satin", "en": "Satin lipstick", "ar": "أحمر شفاه ساتان" }, "info": { "fr": "Tient 6 heures", "en": "Lasts 6 hours", "ar": "يدوم 6 ساعات" },
+      "shades": [ { "color": "#c4475c", "name": { "fr": "Rose ancien", "en": "Old rose", "ar": "وردي عتيق" } }, { "color": "#b3122f", "name": { "fr": "Rouge cerise", "en": "Cherry red", "ar": "أحمر كرزي" } }, { "color": "#b5654f", "name": { "fr": "Nude caramel", "en": "Caramel nude", "ar": "نود كراميل" } }, { "color": "#6d1a3c", "name": { "fr": "Prune", "en": "Plum", "ar": "برقوقي" } } ] },
+    { "id": "tint", "category": "makeup", "shape": "bottle", "color": "#e3ac86", "price": 119, "name": { "fr": "Fond de teint léger", "en": "Light foundation", "ar": "كريم أساس خفيف" }, "info": { "fr": "Fini naturel, 30 ml", "en": "Natural finish, 30 ml", "ar": "لمسة طبيعية، 30 مل" },
+      "shades": [ { "color": "#f0c9a8", "name": { "fr": "Clair", "en": "Light", "ar": "فاتح" } }, { "color": "#e3ac86", "name": { "fr": "Doré", "en": "Golden", "ar": "ذهبي" } }, { "color": "#c98b63", "name": { "fr": "Ambré", "en": "Amber", "ar": "عنبري" } }, { "color": "#8d5a3b", "name": { "fr": "Profond", "en": "Deep", "ar": "غامق" } } ] },
+    { "id": "mascara", "category": "makeup", "shape": "mascara", "color": "#99384d", "price": 75, "name": { "fr": "Mascara volume", "en": "Volume mascara", "ar": "ماسكارا للكثافة" }, "info": { "fr": "Noir intense", "en": "Deep black", "ar": "أسود داكن" } }
+  ]
+}

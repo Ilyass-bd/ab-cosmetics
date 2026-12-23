@@ -1,0 +1,36 @@
+// Interface texts. Product names and shop details are in site.config.json.
+export const strings = {
+  fr: {
+    language: 'Langue', theme: 'Changer les couleurs', light: 'Clair', night: 'Nuit', plum: 'Prune',
+    heroTitle: 'La peau d’abord.', heroText: 'Des soins simples et du maquillage doux, livrés chez vous ou retirés en boutique.', heroButton: 'Composer ma routine',
+    routineTitle: 'Votre routine en 3 gestes', routineText: 'Nettoyer, hydrater, protéger. Matin et soir.', addRoutine: 'Ajouter la routine',
+    shop: 'La boutique', all: 'Tout', clean: 'Nettoyer', hydrate: 'Hydrater', protect: 'Protéger', makeup: 'Maquillage',
+    add: 'Ajouter', added: 'Ajouté', shade: 'Teinte', cart: 'Panier', viewCart: 'Voir mon panier', yourCart: 'Votre panier', empty: 'Votre panier est vide.', browse: 'Voir les produits', close: 'Fermer', less: 'Retirer un',
+    method: 'Comment la recevoir ?', delivery: 'Livraison', pickup: 'Retrait en boutique', free: 'Offerte', freeHint: 'Plus que {n} DH pour la livraison offerte.', subtotal: 'Sous-total', total: 'Total', payLater: 'Vous payez à la réception.',
+    name: 'Prénom', address: 'Adresse de livraison', note: 'Remarque (facultatif)', errorName: 'Écrivez votre prénom.', errorAddress: 'Écrivez votre rue, numéro et ville.',
+    send: 'Commander sur WhatsApp', readyTitle: 'Votre message est prêt', readyText: 'Appuyez sur le bouton, puis sur Envoyer dans WhatsApp. La boutique confirme votre commande.', openWhatsapp: 'Ouvrir WhatsApp', edit: 'Modifier', newOrder: 'Vider le panier',
+    hello: 'Bonjour', dh: 'DH', contact: 'Nous trouver', hours: 'Horaires', phone: 'Téléphone',
+  },
+  en: {
+    language: 'Language', theme: 'Change colours', light: 'Light', night: 'Night', plum: 'Plum',
+    heroTitle: 'Skin comes first.', heroText: 'Simple care and soft make-up, delivered to you or picked up in the shop.', heroButton: 'Build my routine',
+    routineTitle: 'Your routine in 3 steps', routineText: 'Cleanse, hydrate, protect. Morning and evening.', addRoutine: 'Add the routine',
+    shop: 'The shop', all: 'All', clean: 'Cleanse', hydrate: 'Hydrate', protect: 'Protect', makeup: 'Make-up',
+    add: 'Add', added: 'Added', shade: 'Shade', cart: 'Cart', viewCart: 'See my cart', yourCart: 'Your cart', empty: 'Your cart is empty.', browse: 'See the products', close: 'Close', less: 'Remove one',
+    method: 'How do you want it?', delivery: 'Delivery', pickup: 'Pick up in the shop', free: 'Free', freeHint: 'Only {n} DH more for free delivery.', subtotal: 'Subtotal', total: 'Total', payLater: 'You pay when you receive it.',
+    name: 'First name', address: 'Delivery address', note: 'Note (optional)', errorName: 'Enter your first name.', errorAddress: 'Enter your street, number and city.',
+    send: 'Order on WhatsApp', readyTitle: 'Your message is ready', readyText: 'Tap the button, then tap Send in WhatsApp. The shop confirms your order.', openWhatsapp: 'Open WhatsApp', edit: 'Edit', newOrder: 'Empty the cart',
+    hello: 'Hello', dh: 'DH', contact: 'Find us', hours: 'Opening hours', phone: 'Phone',
+  },
+  ar: {
+    language: 'اللغة', theme: 'تغيير الألوان', light: 'فاتح', night: 'ليلي', plum: 'برقوقي',
+    heroTitle: 'بشرتك أولا.', heroText: 'عناية بسيطة ومكياج ناعم، نوصله إليك أو تستلمه من المتجر.', heroButton: 'كوّني روتينك',
+    routineTitle: 'روتينك في 3 خطوات', routineText: 'تنظيف، ترطيب، حماية. صباحا ومساء.', addRoutine: 'أضيفي الروتين',
+    shop: 'المتجر', all: 'الكل', clean: 'تنظيف', hydrate: 'ترطيب', protect: 'حماية', makeup: 'مكياج',
+    add: 'أضيفي', added: 'تمت الإضافة', shade: 'الدرجة', cart: 'السلة', viewCart: 'عرض سلتي', yourCart: 'سلتك', empty: 'سلتك فارغة.', browse: 'تصفحي المنتجات', close: 'إغلاق', less: 'إزالة واحدة',
+    method: 'كيف تريدين استلامها؟', delivery: 'التوصيل', pickup: 'الاستلام من المتجر', free: 'مجاني', freeHint: 'بقي {n} درهم للتوصيل المجاني.', subtotal: 'المجموع الفرعي', total: 'المجموع', payLater: 'الدفع عند الاستلام.',
+    name: 'الاسم', address: 'عنوان التوصيل', note: 'ملاحظة (اختياري)', errorName: 'اكتبي اسمك.', errorAddress: 'اكتبي الزنقة والرقم والمدينة.',
+    send: 'اطلبي عبر واتساب', readyTitle: 'رسالتك جاهزة', readyText: 'اضغطي على الزر ثم على إرسال في واتساب. المتجر يؤكد طلبك.', openWhatsapp: 'فتح واتساب', edit: 'تعديل', newOrder: 'إفراغ السلة',
+    hello: 'مرحبا', dh: 'درهم', contact: 'أين تجدوننا', hours: 'أوقات العمل', phone: 'الهاتف',
+  },
+}
