@@ -1,8 +1,8 @@
 {
   "name": "AB Cosmetics",
   "logo": "logo.svg",
-  "whatsappNumber": "",
-  "phone": "+212 5 00 00 00 00",
+  "whatsappNumber": "+212701146769",
+  "phone": "+212 701 146 769",
   "address": { "fr": "12 rue des Roses (adresse d’exemple)", "en": "12 Rose Street (sample address)", "ar": "12 زنقة الورود (عنوان للمثال)" },
   "hours": { "fr": "Lundi à samedi, 10:00 à 20:00", "en": "Monday to Saturday, 10:00 to 20:00", "ar": "من الإثنين إلى السبت، من 10:00 إلى 20:00" },
   "delivery": { "fee": 30, "freeFrom": 300 },
