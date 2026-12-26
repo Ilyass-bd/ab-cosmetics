@@ -92,9 +92,9 @@ export default function App() {
       <main>
         <section className="hero">
           <div className="hero-art" aria-hidden="true">
-            <Art shape="pump" color="#ffffff" size={170} />
-            <Art shape="bottle" color="#e79a94" size={220} />
-            <Art shape="tube" color="#fbe3df" size={145} />
+            <Art id="foam" size={170} />
+            <Art id="serum" size={220} />
+            <Art id="cream" size={145} />
           </div>
           <div>
             <h1>{t.heroTitle}</h1>
@@ -109,7 +109,7 @@ export default function App() {
           <ol>
             {routine.map((p) => (
               <li key={p.id}>
-                <Art shape={p.shape} color={p.color} size={80} />
+                <Art id={p.id} size={80} />
                 <span><small>{t[p.category]}</small>{p.name[lang]}</span>
                 <strong>{p.price} {t.dh}</strong>
               </li>

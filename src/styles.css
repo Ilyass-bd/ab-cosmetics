@@ -9,7 +9,10 @@ button, input, textarea { font: inherit; color: inherit; }
 button { cursor: pointer; border: 0; background: none; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.art .cap { fill: var(--accent); }
+.art { object-fit: cover; }
+.photo { overflow: hidden; }
+.photo .art { width: 100%; height: 100%; }
+.hero-art .art { flex: 1 1 0; width: 0; min-width: 0; height: calc(100% - 1rem); border-radius: 6rem 6rem 1rem 1rem; }
 
 .top, main > section, footer { max-width: 64rem; margin-inline: auto; padding-inline: 1.1rem; }
 .top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .6rem; padding-block: .9rem; }
@@ -29,7 +32,7 @@ button { cursor: pointer; border: 0; background: none; }
 .round { width: 44px; height: 44px; border-radius: 50%; background: var(--soft); font-size: 1.3rem; line-height: 1; flex: none; }
 
 .hero { display: grid; gap: 1.4rem; margin-bottom: 3rem; }
-.hero-art { display: flex; justify-content: center; align-items: flex-end; gap: 1.2rem; height: 17rem; padding-bottom: 1.5rem; border-radius: 1.6rem; background: var(--soft); }
+.hero-art { display: flex; justify-content: center; align-items: flex-end; gap: 1.2rem; height: 17rem; padding: 0 1rem 1rem; border-radius: 1.6rem; background: var(--soft); }
 .hero h1 { font-size: clamp(2.2rem, 10vw, 3.6rem); margin-bottom: .4rem; }
 .hero p { color: var(--muted); max-width: 30rem; margin-bottom: 1.1rem; }
 .hero .button { width: 100%; }
@@ -42,7 +45,7 @@ button { cursor: pointer; border: 0; background: none; }
 .routine li small { display: block; color: var(--accent); }
 .routine li strong { white-space: nowrap; }
 /* a tinted tile, so white packaging stays visible */
-.routine li .art, .lines .art { flex: none; width: 56px; height: 76px; padding: 6px 0; border-radius: .8rem; background: var(--soft); }
+.routine li .art, .lines .art { flex: none; width: 56px; height: 76px; border-radius: .8rem; background: var(--soft); }
 .routine > .button { width: 100%; }
 
 .filters { display: flex; flex-wrap: wrap; gap: .5rem; margin: .9rem 0 1rem; }

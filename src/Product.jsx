@@ -6,7 +6,7 @@ export default function Product({ product, lang, t, onAdd }) {
   const color = product.shades ? product.shades[shade].color : product.color
   return (
     <li className="product">
-      <div className="photo"><Art shape={product.shape} color={color} /></div>
+      <div className="photo"><Art id={product.id} size={176} /></div>
       <h3>{product.name[lang]}</h3>
       <p>{product.info[lang]}</p>
       {product.shades && (

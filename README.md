@@ -31,7 +31,7 @@ Edit `site.config.json`: name, logo, WhatsApp number, phone, address, hours, del
 
 - `whatsappNumber`: international format, for example `+212 6...`. Empty (the demo) lets you pick who receives the message.
 - Logo: replace `public/logo.svg`.
-- Products are drawings made for this demo (`src/Art.jsx`). Replace them with the client's photos.
+- Product pictures are sample photos from Unsplash in `public/photos`. Replace them with the client's own.
 - Interface texts are in `src/i18n.js`. The page description is in `index.html`.
 
 ## Run it
@@ -60,4 +60,4 @@ Cloudflare Pages: connect the repository, build command `npm run build`, output 
 
 ## Credits
 
-Fonts: DM Sans and Tajawal (SIL Open Font License). Drawings and logo made for this project.
+Fonts: DM Sans and Tajawal (SIL Open Font License). Logo made for this project. Photos from Unsplash (Unsplash License).

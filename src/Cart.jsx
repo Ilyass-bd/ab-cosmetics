@@ -65,7 +65,7 @@ export default function Cart({ open, onClose, cart, setCart, lang, t }) {
                 const p = config.products.find((x) => x.id === l.id)
                 return (
                   <li key={l.key}>
-                    <Art shape={p.shape} color={l.shade == null ? p.color : p.shades[l.shade].color} size={56} />
+                    <Art id={p.id} size={56} />
                     <div>
                       <strong>{p.name[lang]}</strong>
                       <small>{l.shade == null ? '' : `${p.shades[l.shade].name[lang]}, `}{p.price * l.qty} {t.dh}</small>
