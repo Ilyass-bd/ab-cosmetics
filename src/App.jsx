@@ -5,6 +5,7 @@ import { changeQty, totals } from './order.js'
 import Art from './Art.jsx'
 import Product from './Product.jsx'
 import Cart from './Cart.jsx'
+import MadeBy from './MadeBy.jsx'
 
 const themeNames = Object.keys(config.themes)
 const languages = { fr: 'Français', en: 'English', ar: 'العربية' }
@@ -138,7 +139,7 @@ export default function App() {
         <p>{config.address[lang]}</p>
         <p>{t.hours}: {config.hours[lang]}</p>
         <p>{t.phone}: <a href={`tel:${config.phone.replaceAll(' ', '')}`} dir="ltr">{config.phone}</a></p>
-      </footer>
+      <MadeBy lang={lang} /></footer>
 
       <div className="toast" role="status">{notice ? t.added : ''}</div>
       {count > 0 && !open && (
