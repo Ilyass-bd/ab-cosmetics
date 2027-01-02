@@ -5,7 +5,7 @@ export default function Product({ product, lang, t, onAdd }) {
   const [shade, setShade] = useState(product.shades ? 0 : null)
   const color = product.shades ? product.shades[shade].color : product.color
   return (
-    <li className="product">
+    <li className="product" id={`product-${product.id}`} tabIndex={-1}>
       <div className="photo"><Art id={product.id} size={176} /></div>
       <h3>{product.name[lang]}</h3>
       <p>{product.info[lang]}</p>

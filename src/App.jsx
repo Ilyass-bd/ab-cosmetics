@@ -1,10 +1,13 @@
-import { useEffect, useLayoutEffect, useState } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useState } from 'react'
 import config from '../site.config.json'
 import { strings } from './i18n.js'
 import { changeQty, totals } from './order.js'
 import Art from './Art.jsx'
 import Product from './Product.jsx'
 import Cart from './Cart.jsx'
+import Search from './Search.jsx'
+import { Drawer, Sidebar } from './Sidebar.jsx'
+import Helper from './Helper.jsx'
 import MadeBy from './MadeBy.jsx'
 
 const themeNames = Object.keys(config.themes)
@@ -34,6 +37,9 @@ export default function App() {
   const [cart, setCart] = useState(firstCart)
   const [category, setCategory] = useState('all')
   const [open, setOpen] = useState(false)
+  const [menu, setMenu] = useState(false)
+  const [helper, setHelper] = useState(false)
+  const [target, setTarget] = useState(null)
   const [notice, setNotice] = useState(0)
   const t = strings[lang]
 
@@ -59,6 +65,16 @@ export default function App() {
     return () => clearTimeout(timer)
   }, [notice])
 
+  // Goes to one product, or to the whole shop when there is no id.
+  useEffect(() => {
+    if (!target) return
+    const element = document.getElementById(target.id ? `product-${target.id}` : 'shop')
+    element.focus({ preventScroll: true })
+    element.scrollIntoView({ block: target.id ? 'center' : 'start' })
+  }, [target])
+  const show = (id) => { setCategory('all'); setTarget({ id }) }
+  const closeMenu = useCallback(() => setMenu(false), [])
+
   const add = (...items) => {
     setCart((now) => items.reduce((next, [id, shade]) => changeQty(next, id, shade, 1), now))
     setNotice(Date.now())
@@ -71,13 +87,18 @@ export default function App() {
 
   const count = cart.reduce((sum, l) => sum + l.qty, 0)
   const routine = config.routine.map((id) => config.products.find((p) => p.id === id))
+  const links = { t, category, onCategory: setCategory, onHelp: () => setHelper(true) }
   const shown = config.products.filter((p) => category === 'all' || p.category === category)
 
   return (
     <>
       <header className="top">
+        <button className="menu-button" onClick={() => setMenu(true)} aria-label={t.menu} aria-haspopup="dialog">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
         <a className="brand" href="#"><img src={`${import.meta.env.BASE_URL}${config.logo}`} alt="" width="32" height="32" />{config.name}</a>
         <button className="cart-button" onClick={() => setOpen(true)}>{t.cart} <span>{count}</span></button>
+        <Search lang={lang} t={t} onPick={show} onHelp={() => setHelper(true)} />
         <div className="settings">
           <div role="group" aria-label={t.language} className="languages">
             {Object.entries(languages).map(([code, label]) => (
@@ -90,6 +111,8 @@ export default function App() {
         </div>
       </header>
 
+      <div className="page">
+      <Sidebar {...links} />
       <main>
         <section className="hero">
           <div className="hero-art" aria-hidden="true">
@@ -121,7 +144,7 @@ export default function App() {
           </button>
         </section>
 
-        <section id="shop">
+        <section id="shop" tabIndex={-1}>
           <h2>{t.shop}</h2>
           <div className="filters" role="group" aria-label={t.shop}>
             {['all', ...config.categories].map((c) => (
@@ -133,8 +156,9 @@ export default function App() {
           </ul>
         </section>
       </main>
+      </div>
 
-      <footer>
+      <footer id="contact">
         <h2>{t.contact}</h2>
         <p>{config.address[lang]}</p>
         <p>{t.hours}: {config.hours[lang]}</p>
@@ -142,12 +166,15 @@ export default function App() {
       <MadeBy lang={lang} /></footer>
 
       <div className="toast" role="status">{notice ? t.added : ''}</div>
+      <button className={`button helper-button${count > 0 ? ' raised' : ''}`} onClick={() => setHelper(true)} aria-haspopup="dialog">{t.helper}</button>
       {count > 0 && !open && (
         <button className="bar" onClick={() => setOpen(true)}>
           <span>{t.viewCart} ({count})</span>
           <span>{totals(cart, config, 'pickup').total} {t.dh}</span>
         </button>
       )}
+      <Drawer open={menu} onClose={closeMenu} {...links} />
+      <Helper open={helper} onClose={() => setHelper(false)} lang={lang} t={t} onAdd={add} onShow={show} />
       <Cart open={open} onClose={() => setOpen(false)} cart={cart} setCart={setCart} lang={lang} t={t} />
     </>
   )

@@ -1,6 +1,14 @@
 {
-  // Free static hosting on Cloudflare Workers.
+  // One free Cloudflare Worker serves both the site (dist/) and the beauty helper's API.
   "name": "ab-cosmetics",
+  "main": "worker/index.js",
   "compatibility_date": "2026-10-01",
-  "assets": { "directory": "./dist" }
+  "assets": { "directory": "./dist", "run_worker_first": ["/api/*"] },
+  // Cloudflare's own AI. No key needed; on the free plan it stops at the daily allowance.
+  "ai": { "binding": "AI", "remote": true },
+  // Questions per minute: for one visitor, then for everybody together.
+  "ratelimits": [
+    { "name": "CLIENT_LIMIT", "namespace_id": "4101", "simple": { "limit": 8, "period": 60 } },
+    { "name": "SHOP_LIMIT", "namespace_id": "4102", "simple": { "limit": 40, "period": 60 } }
+  ]
 }

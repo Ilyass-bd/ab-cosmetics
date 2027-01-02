@@ -1,6 +1,12 @@
 // Interface texts. Product names and shop details are in site.config.json.
 export const strings = {
   fr: {
+    menu: 'Menu', search: 'Rechercher un produit', searchHint: 'Rechercher un produit', clear: 'Effacer', results: 'Résultats : {n}', noResults: 'Aucun résultat pour « {q} »', noResultsTip: 'Essayez un autre mot, par exemple « crème » ou « mascara ».',
+    helper: 'Besoin d’un conseil ?', helperTitle: 'Conseil beauté', helperNotice: 'Réponses écrites par une IA : elle peut se tromper et ne donne pas d’avis médical. N’écrivez pas d’informations personnelles.',
+    helperStart: 'Dites-moi ce que vous cherchez, ou commencez par :', helperIdeas: ['Une routine simple pour peau sèche', 'Une routine du matin pour peau grasse', 'Un maquillage léger pour tous les jours'],
+    helperAsk: 'Votre question', helperSend: 'Envoyer', helperWaiting: 'Je cherche dans la boutique…', you: 'Vous', addAll: 'Tout ajouter', chooseShade: 'Choisir la teinte', retry: 'Réessayer', restart: 'Nouvelle conversation', askShop: 'Demander à la boutique sur WhatsApp',
+    helperMedical: 'Pour un problème de peau, une allergie, une réaction, un traitement ou une grossesse, demandez conseil à un médecin ou à un pharmacien avant d’utiliser un produit. Je ne peux pas vous conseiller là-dessus. Pour un autre sujet, commencez une nouvelle conversation.',
+    helperBusy: 'Beaucoup de questions en ce moment. Réessayez dans une minute.', helperDown: 'Le conseil n’est pas disponible pour le moment. Réessayez plus tard ou écrivez à la boutique.',
     language: 'Langue', theme: 'Changer les couleurs', light: 'Clair', night: 'Nuit', plum: 'Prune',
     heroTitle: 'La peau d’abord.', heroText: 'Des soins simples et du maquillage doux, livrés chez vous ou retirés en boutique.', heroButton: 'Composer ma routine',
     routineTitle: 'Votre routine en 3 gestes', routineText: 'Nettoyer, hydrater, protéger. Matin et soir.', addRoutine: 'Ajouter la routine',
@@ -12,6 +18,12 @@ export const strings = {
     hello: 'Bonjour', dh: 'DH', contact: 'Nous trouver', hours: 'Horaires', phone: 'Téléphone',
   },
   en: {
+    menu: 'Menu', search: 'Search for a product', searchHint: 'Search for a product', clear: 'Clear', results: 'Results: {n}', noResults: 'No results for “{q}”', noResultsTip: 'Try another word, for example “cream” or “mascara”.',
+    helper: 'Need advice?', helperTitle: 'Beauty advice', helperNotice: 'Answers are written by an AI: it can be wrong and gives no medical advice. Do not write personal details.',
+    helperStart: 'Tell me what you are looking for, or start with:', helperIdeas: ['A simple routine for dry skin', 'A morning routine for oily skin', 'Light make-up for every day'],
+    helperAsk: 'Your question', helperSend: 'Send', helperWaiting: 'Looking through the shop…', you: 'You', addAll: 'Add all', chooseShade: 'Choose a shade', retry: 'Try again', restart: 'New conversation', askShop: 'Ask the shop on WhatsApp',
+    helperMedical: 'For a skin problem, an allergy, a reaction, a treatment or a pregnancy, ask a doctor or pharmacist before you use a product. I cannot advise you on this. For another subject, start a new conversation.',
+    helperBusy: 'Many questions right now. Try again in a minute.', helperDown: 'Advice is not available right now. Try again later or write to the shop.',
     language: 'Language', theme: 'Change colours', light: 'Light', night: 'Night', plum: 'Plum',
     heroTitle: 'Skin comes first.', heroText: 'Simple care and soft make-up, delivered to you or picked up in the shop.', heroButton: 'Build my routine',
     routineTitle: 'Your routine in 3 steps', routineText: 'Cleanse, hydrate, protect. Morning and evening.', addRoutine: 'Add the routine',
@@ -23,6 +35,12 @@ export const strings = {
     hello: 'Hello', dh: 'DH', contact: 'Find us', hours: 'Opening hours', phone: 'Phone',
   },
   ar: {
+    menu: 'القائمة', search: 'ابحثي عن منتج', searchHint: 'ابحثي عن منتج', clear: 'مسح', results: 'النتائج: {n}', noResults: 'لا توجد نتائج عن «{q}»', noResultsTip: 'جربي كلمة أخرى، مثل «كريم» أو «ماسكارا».',
+    helper: 'تحتاجين نصيحة؟', helperTitle: 'نصائح الجمال', helperNotice: 'الأجوبة يكتبها ذكاء اصطناعي: قد يخطئ ولا يقدم نصائح طبية. لا تكتبي معلومات شخصية.',
+    helperStart: 'أخبريني عما تبحثين، أو ابدئي بـ:', helperIdeas: ['روتين بسيط للبشرة الجافة', 'روتين صباحي للبشرة الدهنية', 'مكياج خفيف لكل يوم'],
+    helperAsk: 'سؤالك', helperSend: 'إرسال', helperWaiting: 'أبحث في المتجر…', you: 'أنت', addAll: 'أضيفي الكل', chooseShade: 'اختاري الدرجة', retry: 'أعيدي المحاولة', restart: 'محادثة جديدة', askShop: 'اسألي المتجر على واتساب',
+    helperMedical: 'في حالة مشكلة جلدية أو حساسية أو رد فعل أو علاج أو حمل، استشيري طبيبا أو صيدليا قبل استعمال أي منتج. لا أستطيع تقديم نصيحة في هذا الموضوع. لموضوع آخر، ابدئي محادثة جديدة.',
+    helperBusy: 'الأسئلة كثيرة الآن. أعيدي المحاولة بعد دقيقة.', helperDown: 'النصائح غير متاحة الآن. أعيدي المحاولة لاحقا أو راسلي المتجر.',
     language: 'اللغة', theme: 'تغيير الألوان', light: 'فاتح', night: 'ليلي', plum: 'برقوقي',
     heroTitle: 'بشرتك أولا.', heroText: 'عناية بسيطة ومكياج ناعم، نوصله إليك أو تستلمه من المتجر.', heroButton: 'كوّني روتينك',
     routineTitle: 'روتينك في 3 خطوات', routineText: 'تنظيف، ترطيب، حماية. صباحا ومساء.', addRoutine: 'أضيفي الروتين',
