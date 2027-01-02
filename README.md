@@ -6,6 +6,10 @@ Demo site for a cosmetics shop. It is not a real business: the name, products, p
 |---|---|---|
 | ![Light](screenshots/light.png) | ![Night](screenshots/night.png) | ![Plum](screenshots/plum.png) |
 
+| Search | Menu | AI helper (sample answer) |
+|---|---|---|
+| ![Search](screenshots/search.png) | ![Menu](screenshots/menu.png) | ![AI helper](screenshots/helper.png) |
+
 | Products | Cart in Arabic |
 |---|---|
 | ![Products](screenshots/products.png) | ![Cart](screenshots/cart-arabic.png) |
