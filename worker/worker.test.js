@@ -44,7 +44,7 @@ test('only Arabic answers get the Arabic writing rules', () => {
 
 test('health subjects never reach the AI, even when mentioned earlier', async () => {
   const { ask, calls } = setup()
-  for (const text of ['J’ai de l’eczéma', 'I am allergic to nuts', 'عندي حساسية', 'Je suis enceinte', 'I had a reaction to a cream', 'J’ai de l’acné']) {
+  for (const text of ['J’ai de l’eczéma', 'I am allergic to nuts', 'عندي حساسية', 'عندي أكزيما', 'عندي إكزيما', 'عندي اكزيما', 'Je suis enceinte', 'I had a reaction to a cream', 'J’ai de l’acné']) {
     assert.deepEqual(await (await ask(question(text))).json(), { medical: true }, text)
   }
   const later = { lang: 'en', messages: [{ role: 'user', content: 'I have eczema' }, { role: 'assistant', content: 'See a doctor' }, { role: 'user', content: 'and which cream?' }] }

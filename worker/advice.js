@@ -27,7 +27,7 @@ const medical = [
   /\bacn[eé]|\bcyst|kyste|infect|\brash|d[eé]mangeais|\bitch|br[uû]lure|\bburn(s|t|ed|ing)?\b|gonfl[eé]|swollen|swelling|saigne|bleed|plaie|\bwound|cicatri|\bscar/i,
   /\br[eé]action|m[eé]dicament|medication|medicine|isotr[eé]tino|roaccutane|accutane|antibioti|cortiso|hydrocortiso|tr[eé]tino/i,
   /enceinte|grossesse|pregnan|allait|breastfe/i,
-  /حساسي[ةه]|اكزيما|[إا]كزيما|صدفي[ةه]|التهاب|حب الشباب|حك[ةه]|طفح|حروق|جرح|دواء|حامل|الحمل|رضاع|مرض جلدي|وردي[ةه] الوجه/,
+  /حساسي[ةه]|[اأإ]كزيما|صدفي[ةه]|التهاب|حب الشباب|حك[ةه]|طفح|حروق|جرح|دواء|حامل|الحمل|رضاع|مرض جلدي|وردي[ةه] الوجه/,
 ]
 export const isMedical = (text) => medical.some((pattern) => pattern.test(text))
 
