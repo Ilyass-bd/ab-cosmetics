@@ -179,8 +179,11 @@ footer h2 { color: var(--ink); margin-bottom: .4rem; }
 .ask input { flex: 1; min-width: 0; min-height: 48px; padding: .6rem 1rem; border-radius: 3rem; border: 1px solid var(--muted); background: var(--card); }
 .ask .button[aria-disabled='true'] { opacity: .6; cursor: default; }
 
-/* Very small phones: languages and colours still fit side by side. */
+/* Very small phones: the cart stays beside the name, languages and colours side by side. */
 @media (max-width: 22.5rem) {
+  .top { column-gap: .35rem; }
+  .brand { gap: .4rem; font-size: 1.1rem; }
+  .cart-button { gap: .35rem; }
   .settings { flex-wrap: wrap; gap: .3rem; }
   .languages button { padding-inline: .3rem; }
   .theme { padding-inline: .6rem; }
