@@ -37,6 +37,11 @@ test('the AI is told about every product in every language', () => {
   for (const lang of ['fr', 'en', 'ar']) for (const p of config.products) assert.ok(prompt(lang).includes(p.name[lang]))
 })
 
+test('only Arabic answers get the Arabic writing rules', () => {
+  assert.match(prompt('ar'), /Arabic rules/)
+  for (const lang of ['fr', 'en']) assert.doesNotMatch(prompt(lang), /Arabic rules/)
+})
+
 test('health subjects never reach the AI, even when mentioned earlier', async () => {
   const { ask, calls } = setup()
   for (const text of ['J’ai de l’eczéma', 'I am allergic to nuts', 'عندي حساسية', 'Je suis enceinte', 'I had a reaction to a cream', 'J’ai de l’acné']) {
